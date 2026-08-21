@@ -1,0 +1,150 @@
+/* Core Styling & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #03030c;
+    color: #e2e8f0;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background Canvas Layer */
+#matrixCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Glassmorphism Hub UI Container */
+.glass-card {
+    position: relative;
+    z-index: 5;
+    background: rgba(6, 6, 20, 0.65);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 3.5rem 2.5rem;
+    width: 90%;
+    max-width: 480px;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+/* Header Text Styles */
+.status-indicator {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.75rem;
+    color: #10b981;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.main-title {
+    font-family: 'Syncopate', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.glow-text {
+    color: #00f2fe;
+    text-shadow: 0 0 15px rgba(0, 242, 254, 0.6);
+}
+
+.tagline {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 3.5rem;
+}
+
+/* Interactive Control Column */
+.control-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Highly Creative Cyber Buttons */
+.cyber-btn {
+    position: relative;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.2rem;
+    color: #fff;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Corner decoration brackets for tech aesthetic */
+.corner-border::before, .corner-border::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-style: solid;
+    transition: all 0.3s ease;
+}
+.cyber-btn::before {
+    top: 0; left: 0; border-width: 2px 0 0 2px; border-color: transparent;
+}
+
+/* Button Variants Styling Rules */
+.btn-cyan:hover {
+    border-color: #00f2fe;
+    background: rgba(0, 242, 254, 0.08);
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.3), inset 0 0 10px rgba(0, 242, 254, 0.2);
+    color: #00f2fe;
+}
+
+.btn-magenta:hover {
+    border-color: #ff007f;
+    background: rgba(255, 0, 127, 0.08);
+    box-shadow: 0 0 20px rgba(255, 0, 127, 0.3), inset 0 0 10px rgba(255, 0, 127, 0.2);
+    color: #ff007f;
+}
+
+.btn-yellow:hover {
+    border-color: #f59e0b;
+    background: rgba(245, 158, 11, 0.08);
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.3), inset 0 0 10px rgba(245, 158, 11, 0.2);
+    color: #f59e0b;
+}
+
+/* Animations for hover interactions */
+.cyber-btn:hover {
+    transform: scale(1.02);
+}
+
+.cyber-btn:active {
+    transform: scale(0.99);
+}
+
+.btn-icon {
+    font-size: 1.2rem;
+}

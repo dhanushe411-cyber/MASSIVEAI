@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Challenge to Project Hub</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <div class="animated-bg"></div>
+
+    <div class="container">
+        <header>
+            <h1>India: Crisis to Resolution</h1>
+            <p>Click on any historical problem statement to explore the strategic project breakdown.</p>
+        </header>
+
+        <div class="grid">
+            <div class="card" onclick="openProject('agri-project')">
+                <div class="badge">2015</div>
+                <h2>The 2015 Agricultural Distress</h2>
+                <p>Severe droughts, unseasonal rains, and falling crop prices triggered a massive agrarian crisis across India.</p>
+                <span class="action-btn">Analyze Project &rarr;</span>
+            </div>
+
+            <div class="card" onclick="openProject('british-project')">
+                <div class="badge">History</div>
+                <h2>The British Colonization (1757)</h2>
+                <p>How a trading entity, the East India Company, exploited fragmented kingdoms to occupy and govern a subcontinent.</p>
+                <span class="action-btn">Analyze Project &rarr;</span>
+            </div>
+
+            <div class="card" onclick="openProject('finance-project')">
+                <div class="badge">1991</div>
+                <h2>The 1991 Balance of Payments Crisis</h2>
+                <p>India was days away from defaulting on its international debt, with gold reserves physically flown out as collateral.</p>
+                <span class="action-btn">Analyze Project &rarr;</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="project-overlay" class="overlay">
+        <div class="overlay-content">
+            <button class="close-btn" onclick="closeProject()">&times; Close Project</button>
+           
+            <div id="agri-project" class="project-detail">
+                <h2>Project: Revitalizing Indian Agriculture (Post-2015)</h2>
+                <hr>
+                <h3>The Core Problem</h3>
+                <p>In 2015, back-to-back monsoon failures left over 50% of India's farmland without proper irrigation, leading to severe crop failures, high farmer debt, and systemic rural distress.</p>
+                <h3>The Solution Blueprint</h3>
+                <ul>
+                    <li><strong>PM Krishi Sinchayee Yojana:</strong> Scaled up "Har Khet Ko Pani" (water to every field) through micro-irrigation.</li>
+                    <li><strong>PM Fasal Bima Yojana (Crop Insurance):</strong> Launched to provide a safety net against climate uncertainties with minimal premiums.</li>
+                    <li><strong>e-NAM (Electronic National Agriculture Market):</strong> Digitalized mandis to cut out exploitative middlemen and give farmers direct market access.</li>
+                </ul>
+            </div>
+
+            <div id="british-project" class="project-detail">
+                <h2>Project: Decolonization & Nation Building</h2>
+                <hr>
+                <h3>The Core Problem</h3>
+                <p>The British occupied India using "Divide and Rule" tactics, leveraging superior military technology, corporate exploitation via the East India Company, and targeting financially vulnerable regional kingdoms.</p>
+                <h3>The Solution Blueprint</h3>
+                <ul>
+                    <li><strong>The Mass Mobilization Strategy:</strong> Mahatma Gandhi transformed a fractured resistance into a unified, non-violent mass movement (Satyagraha), disrupting British administrative machinery.</li>
+                    <li><strong>The Geopolitical Pivot:</strong> Post-WWII economic exhaustion left Britain unable to sustain control over a rebellious military and civil population in India.</li>
+                    <li><strong>The Constitutional Solution:</strong> Dr. B.R. Ambedkar and the drafting committee engineered a unified federal constitution, merging 560+ princely states into one democratic republic.</li>
+                </ul>
+            </div>
+
+            <div id="finance-project" class="project-detail">
+                <h2>Project: Liberalization, Privatization, Globalization (LPG)</h2>
+                <hr>
+                <h3>The Core Problem</h3>
+                <p>By 1991, India's foreign exchange reserves had plummeted to just \$1.2 billion—barely enough to finance two weeks of essential imports. Strict regulatory frameworks (License Raj) had choked domestic growth.</p>
+                <h3>The Solution Blueprint</h3>
+                <ul>
+                    <li><strong>Dismantling License Raj:</strong> Abolished industrial licensing for most sectors, allowing private businesses to innovate and scale freely.</li>
+                    <li><strong>Rupee Devaluation & Trade Policy:</strong> Devalued the currency to boost exports and slashed astronomical import tariffs to integrate with global supply chains.</li>
+                    <li><strong>Opening Up to Foreign Capital:</strong> Opened domestic sectors to Foreign Direct Investment (FDI), sparking India's technology and service sector boom.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

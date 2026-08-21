@@ -1,0 +1,142 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a16;
+    color: #fff;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Canvas Background Fixed positioned */
+#bgCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Glassmorphic Container */
+.container {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 3rem;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px rgba(255, 255, 255, 0.08) solid;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    max-width: 500px;
+    width: 90%;
+}
+
+/* Typography & Headings */
+.brand-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(45deg, #fff, #a5b4fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.brand-name .accent {
+    background: linear-gradient(45deg, #00f2fe, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(0, 242, 254, 0.6);
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Button Layout */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Creative Dynamic Buttons */
+.btn {
+    position: relative;
+    padding: 1rem 2rem;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.btn-icon {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.btn-text {
+    position: relative;
+    z-index: 2;
+}
+
+/* Button Individual Glowing Custom Effects */
+.btn-primary:hover {
+    
+    border-color: #00f2fe;
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.4);
+    background: rgba(0, 242, 254, 0.05);
+}
+
+.btn-secondary:hover {
+    
+    border-color: #ff007f;
+    box-shadow: 0 0 25px rgba(255, 0, 127, 0.4);
+    background: rgba(255, 0, 127, 0.05);
+}
+
+.btn-tertiary:hover {
+    border-color: #7f00ff;
+    box-shadow: 0 0 25px rgba(127, 0, 255, 0.4);
+    background: rgba(127, 0, 255, 0.05);
+}
+
+/* Hover Micro-interactions */
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn:hover .btn-icon {
+    transform: scale(1.2) rotate(-10deg);
+}
+
+/* Active click state */
+.btn:active {
+    transform: translateY(1px);
+}
